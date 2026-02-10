@@ -1,0 +1,8 @@
+{
+  "name": "Copy of MedManager Vesper",
+  "description": "Une application de gestion médicale complète pour cabinets, offrant un tableau de bord analytique, la gestion des patients et rendez-vous, et un système de facturation robuste.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
